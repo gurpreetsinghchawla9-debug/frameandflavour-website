@@ -1,0 +1,659 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+
+<title>Frame & Flavour | Brand & Digital Growth Agency</title>
+
+<meta name="description" content="Frame & Flavour helps businesses grow through professional videography, creative reels, branding and digital marketing in Jalandhar, Punjab.">
+
+<meta name="keywords" content="Frame and Flavour, Digital Marketing Jalandhar, Videography Jalandhar, Reels, Branding, Social Media Management">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #090909;
+  color: #f5f1e9;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+:root {
+  --gold: #d5ae69;
+  --muted: #aaa49a;
+  --panel: #141414;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 7%;
+  background: rgba(9,9,9,.94);
+  border-bottom: 1px solid #29241c;
+  backdrop-filter: blur(12px);
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo span { color: var(--gold); }
+
+.navlinks {
+  display: flex;
+  gap: 24px;
+  font-size: 13px;
+  color: #c6c0b7;
+}
+
+.navlinks a:hover { color: var(--gold); }
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #100e0a;
+  padding: 13px 23px;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: bold;
+  border: 1px solid var(--gold);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 650px;
+  padding: 115px 8% 90px;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 75% 40%, #332719 0%, transparent 42%),
+    linear-gradient(130deg,#090909,#11100e);
+}
+
+.hero-content { max-width: 760px; }
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 22px;
+}
+
+h1 {
+  font-size: clamp(43px,8vw,83px);
+  line-height: 1.07;
+  letter-spacing: -3px;
+  margin-bottom: 25px;
+}
+
+h1 span { color: var(--gold); }
+
+.hero p {
+  max-width: 540px;
+  color: #b6b0a7;
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+
+.hero-note {
+  margin-top: 40px;
+  color: #837b70;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+section { padding: 85px 8%; }
+
+.section-head {
+  max-width: 650px;
+  margin-bottom: 40px;
+}
+
+.section-head h2 {
+  font-size: clamp(29px,5vw,45px);
+  line-height: 1.2;
+  margin-bottom: 13px;
+}
+
+.section-head p { color: var(--muted); }
+
+.gold { color: var(--gold); }
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
+}
+
+.service {
+  background: var(--panel);
+  padding: 27px 20px;
+  border: 1px solid #28231b;
+  min-height: 170px;
+}
+
+.service small {
+  color: var(--gold);
+  font-size: 12px;
+}
+
+.service h3 {
+  margin: 18px 0 8px;
+  font-size: 18px;
+}
+
+.service p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.about {
+  background: #11100e;
+  border-top: 1px solid #211d17;
+  border-bottom: 1px solid #211d17;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-copy p {
+  color: var(--muted);
+  margin: 15px 0;
+}
+
+.camera-card {
+  min-height: 300px;
+  background: linear-gradient(145deg,#242019,#100f0d);
+  border: 1px solid #51402a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+}
+
+.camera-card .symbol {
+  font-size: 64px;
+  color: var(--gold);
+}
+
+.camera-card h3 { font-size: 25px; }
+
+.camera-card p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.packages {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 17px;
+}
+
+.package {
+  background: var(--panel);
+  border: 1px solid #302a20;
+  padding: 30px 23px;
+  position: relative;
+}
+
+.package.featured {
+  border-color: var(--gold);
+  background: linear-gradient(145deg,#211a11,#121212);
+}
+
+.package .tag {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.package h3 {
+  font-size: 22px;
+  margin: 14px 0;
+}
+
+.price {
+  font-size: 33px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.price small {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: normal;
+}
+
+.package p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.package ul {
+  list-style: none;
+  margin: 20px 0;
+  color: #d4cec3;
+  font-size: 13px;
+}
+
+.package li { margin: 10px 0; }
+
+.package li::before {
+  content: "✓";
+  color: var(--gold);
+  margin-right: 9px;
+}
+
+.package .btn {
+  display: block;
+  text-align: center;
+  margin-top: 24px;
+}
+
+.campaign {
+  text-align: center;
+  background: linear-gradient(120deg,#211a11,#100f0d);
+  border-top: 1px solid #48351f;
+  border-bottom: 1px solid #48351f;
+}
+
+.campaign h2 {
+  font-size: clamp(30px,5vw,49px);
+  line-height: 1.2;
+}
+
+.campaign p {
+  color: var(--muted);
+  max-width: 550px;
+  margin: 18px auto 25px;
+}
+
+.benefits {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.benefits span {
+  border: 1px solid #59462b;
+  padding: 10px 14px;
+  font-size: 12px;
+  color: #dfc79d;
+}
+
+.booking {
+  background: #10100f;
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 50px;
+}
+
+.booking-info p {
+  color: var(--muted);
+  margin: 12px 0;
+}
+
+form {
+  background: var(--panel);
+  border: 1px solid #302a20;
+  padding: 28px;
+}
+
+label {
+  display: block;
+  font-size: 12px;
+  color: #d4c9b8;
+  margin: 13px 0 6px;
+}
+
+input, select, textarea {
+  width: 100%;
+  background: #0c0c0c;
+  border: 1px solid #38332b;
+  color: white;
+  padding: 14px;
+  border-radius: 2px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 1px solid var(--gold);
+}
+
+form button {
+  width: 100%;
+  margin-top: 22px;
+}
+
+footer {
+  padding: 38px 8%;
+  background: #080808;
+  border-top: 1px solid #29231b;
+  text-align: center;
+}
+
+footer p {
+  color: #8e877c;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+footer .logo { font-size: 22px; }
+
+@media(max-width:760px) {
+  .navlinks { display: none; }
+  nav { padding: 16px 5%; }
+  .hero { min-height: 580px; padding: 85px 7%; }
+  section { padding: 65px 7%; }
+  .services { grid-template-columns: 1fr 1fr; }
+  .packages { grid-template-columns: 1fr; }
+  .about-grid, .booking-grid { grid-template-columns: 1fr; }
+  h1 { letter-spacing: -2px; }
+}
+
+@media(max-width:390px) {
+  .services { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#" class="logo">FRAME <span>&</span> FLAVOUR</a>
+  <div class="navlinks">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#packages">Packages</a>
+    <a href="#booking">Contact</a>
+  </div>
+  <a href="#booking" class="btn">Let's Talk</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">CREATIVE VISION. PROFESSIONAL IMPACT.</div>
+    <h1>We Build<br><span>Brands.</span><br>We Create Impact.</h1>
+    <p>
+      More than just content. We help businesses build a stronger
+      identity, create meaningful digital experiences and grow
+      with professional creative marketing.
+    </p>
+    <a href="#booking" class="btn">START YOUR PROJECT →</a>
+    <div class="hero-note">BRANDING · VIDEOGRAPHY · DIGITAL GROWTH</div>
+  </div>
+</header>
+
+<section id="about" class="about">
+  <div class="about-grid">
+    <div class="about-copy">
+      <div class="eyebrow">ABOUT FRAME & FLAVOUR</div>
+      <h2>Turning Creative Ideas Into <span class="gold">Brand Experiences.</span></h2>
+      <p>
+        Frame & Flavour is a creative brand and digital growth
+        studio focused on helping businesses stand out.
+      </p>
+      <p>
+        From professional videography and promotional reels to
+        branding and digital presence, we bring ideas to life
+        through purposeful creativity.
+      </p>
+      <a href="#services" class="btn">EXPLORE OUR SERVICES</a>
+    </div>
+
+    <div class="camera-card">
+      <div class="symbol">◉</div>
+      <h3>Every Frame Tells A Story.</h3>
+      <p>Professional mobile videography · iPhone 15 · DJI OM 7</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-head">
+    <div class="eyebrow">WHAT WE DO</div>
+    <h2>Creative Services.<br><span class="gold">Real Business Focus.</span></h2>
+    <p>Everything your brand needs to build a professional digital presence.</p>
+  </div>
+
+  <div class="services">
+    <div class="service">
+      <small>01 / CONTENT</small>
+      <h3>Videography</h3>
+      <p>Professional business shoots and promotional visuals.</p>
+    </div>
+    <div class="service">
+      <small>02 / CREATIVE</small>
+      <h3>Reels & Editing</h3>
+      <p>Engaging short-form videos designed for your audience.</p>
+    </div>
+    <div class="service">
+      <small>03 / IDENTITY</small>
+      <h3>Branding</h3>
+      <p>Creative brand identity and visual communication.</p>
+    </div>
+    <div class="service">
+      <small>04 / GROWTH</small>
+      <h3>Digital Marketing</h3>
+      <p>Social media content and digital brand promotion.</p>
+    </div>
+  </div>
+</section>
+
+<section id="packages" class="about">
+  <div class="section-head">
+    <div class="eyebrow">MONTHLY PARTNERSHIPS</div>
+    <h2>Choose Your Brand's <span class="gold">Next Level.</span></h2>
+    <p>Monthly promotional reel packages for businesses ready to grow.</p>
+  </div>
+
+  <div class="packages">
+
+    <div class="package">
+      <div class="tag">01 / STARTER</div>
+      <h3>The Spark</h3>
+      <div class="price">₹3,999 <small>/ month</small></div>
+      <p>Start building your brand's digital presence.</p>
+      <ul>
+        <li>4 promotional reels</li>
+        <li>Creative video editing</li>
+        <li>Professional content delivery</li>
+      </ul>
+      <a href="#booking" class="btn" onclick="choosePackage('The Spark - ₹3,999/month')">SELECT PACKAGE</a>
+    </div>
+
+    <div class="package featured">
+      <div class="tag">02 / GROWTH</div>
+      <h3>The Momentum</h3>
+      <div class="price">₹6,999 <small>/ month</small></div>
+      <p>Build consistency and stronger brand visibility.</p>
+      <ul>
+        <li>8 promotional reels</li>
+        <li>Creative video editing</li>
+        <li>Professional content delivery</li>
+      </ul>
+      <a href="#booking" class="btn" onclick="choosePackage('The Momentum - ₹6,999/month')">SELECT PACKAGE</a>
+    </div>
+
+    <div class="package">
+      <div class="tag">03 / PREMIUM</div>
+      <h3>The Signature</h3>
+      <div class="price">₹10,999 <small>/ month</small></div>
+      <p>A stronger content presence for ambitious brands.</p>
+      <ul>
+        <li>12 promotional reels</li>
+        <li>Creative video editing</li>
+        <li>Professional content delivery</li>
+      </ul>
+      <a href="#booking" class="btn" onclick="choosePackage('The Signature - ₹10,999/month')">SELECT PACKAGE</a>
+    </div>
+
+  </div>
+  <p style="color:#999;font-size:12px;margin-top:22px">
+    Additional services and deliverables can be discussed separately.
+    Final scope and shoot schedule will be confirmed in the agreement.
+  </p>
+</section>
+
+<section class="campaign">
+  <div class="eyebrow">2027 BRAND GROWTH CAMPAIGN</div>
+  <h2>NEW YEAR.<br><span class="gold">NEW VISION.</span><br>BIGGER GROWTH.</h2>
+  <p>
+    Take your business beyond ordinary with creative direction,
+    professional content and a stronger digital identity.
+  </p>
+  <div class="benefits">
+    <span>Complimentary Brand Audit</span>
+    <span>Personalised Content Direction</span>
+    <span>New Year Campaign Planning</span>
+  </div>
+  <p style="color:#d5ae69;font-size:12px;letter-spacing:2px">
+    LIMITED TO 3 SELECTED BUSINESS PARTNERSHIPS
+  </p>
+  <a href="#booking" class="btn">DISCUSS YOUR PROJECT →</a>
+</section>
+
+<section id="booking" class="booking">
+  <div class="booking-grid">
+    <div class="booking-info">
+      <div class="eyebrow">LET'S WORK TOGETHER</div>
+      <h2>Have A Project In <span class="gold">Mind?</span></h2>
+      <p>
+        Tell us a little about your business. We'll connect with
+        you on WhatsApp to discuss your project.
+      </p>
+      <p><strong class="gold">Frame & Flavour</strong></p>
+      <p>Jalandhar, Punjab, India</p>
+      <p>Creative Vision. Professional Impact.</p>
+    </div>
+
+    <form id="bookingForm">
+      <h3>Start Your Enquiry</h3>
+
+      <label for="name">Your Full Name *</label>
+      <input id="name" type="text" placeholder="Enter your name" required>
+
+      <label for="business">Business / Brand Name *</label>
+      <input id="business" type="text" placeholder="Your business name" required>
+
+      <label for="phone">Contact Number *</label>
+      <input id="phone" type="tel" placeholder="Your mobile number" required>
+
+      <label for="service">Service Required *</label>
+      <select id="service" required>
+        <option value="">Select a service</option>
+        <option>Videography</option>
+        <option>Reels & Video Editing</option>
+        <option>Social Media Marketing</option>
+        <option>Branding & Digital Presence</option>
+        <option>Complete Business Growth</option>
+        <option>Other</option>
+      </select>
+
+      <label for="package">Interested Package</label>
+      <select id="package">
+        <option>Not decided yet</option>
+        <option>The Spark - ₹3,999/month</option>
+        <option>The Momentum - ₹6,999/month</option>
+        <option>The Signature - ₹10,999/month</option>
+        <option>Custom Project</option>
+      </select>
+
+      <label for="message">Tell us about your project</label>
+      <textarea id="message" placeholder="What are you looking for?"></textarea>
+
+      <button type="submit" class="btn">SEND ENQUIRY ON WHATSAPP →</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">FRAME <span class="gold">&</span> FLAVOUR</div>
+  <p>Creative Vision. Professional Impact.</p>
+  <p>© 2027 Frame & Flavour. All Rights Reserved.</p>
+</footer>
+
+<script>
+function choosePackage(packageName) {
+  document.getElementById("package").value = packageName;
+}
+
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const business = document.getElementById("business").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const service = document.getElementById("service").value;
+  const packageName = document.getElementById("package").value;
+  const message = document.getElementById("message").value.trim();
+
+  const text =
+`NEW CLIENT ENQUIRY - FRAME & FLAVOUR
+
+Name: ${name}
+Business: ${business}
+Contact: ${phone}
+Service Required: ${service}
+Interested Package: ${packageName}
+
+Project Details:
+${message}
+
+Website Booking Enquiry`;
+
+  const whatsappURL =
+    "https://wa.me/916239750615?text=" + encodeURIComponent(text);
+
+  window.open(whatsappURL, "_blank");
+});
+</script>
+
+</body>
+</html>
